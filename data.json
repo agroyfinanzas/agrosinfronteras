@@ -1,50 +1,62 @@
 {
-  "fecha": "28/11/2026",
-  "hora": "16:43",
-  "timestamp": "2026-11-28T16:43:31.655547-03:00",
+  "fecha": "30/11/2026",
+  "hora": "19:04",
+  "timestamp": "2026-11-30T19:04:07.458690-03:00",
   "dolar": {
-    "compra": 1575.0,
-    "venta": 1625.0,
+    "compra": 1580.0,
+    "venta": 1630.0,
     "fuente": "DolarAPI · BNA Oficial"
   },
   "granos": {
     "soja": {
       "ars": 430000,
-      "usd_tn": 264.62,
-      "usd_qq": 26.46,
+      "usd_tn": 263.8,
+      "usd_qq": 26.38,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "maiz": {
       "ars": 262675,
-      "usd_tn": 161.65,
-      "usd_qq": 16.16,
+      "usd_tn": 161.15,
+      "usd_qq": 16.12,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "trigo": {
       "ars": 283412,
-      "usd_tn": 174.41,
-      "usd_qq": 17.44,
+      "usd_tn": 173.87,
+      "usd_qq": 17.39,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "girasol": {
       "ars": 500000,
-      "usd_tn": 307.69,
-      "usd_qq": 30.77,
+      "usd_tn": 306.75,
+      "usd_qq": 30.68,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "sorgo": {
       "ars": 269600,
-      "usd_tn": 165.91,
-      "usd_qq": 16.59,
+      "usd_tn": 165.4,
+      "usd_qq": 16.54,
       "mes": "Referencia",
       "fuente": "fallback"
     }
   },
   "hacienda": {
+    "vaca": {
+      "min": 2900.0,
+      "max": 3000.0,
+      "promedio": 2946,
+      "fuente": "MAG Cañuelas"
+    },
+    "toro": {
+      "min": 3300.0,
+      "max": 3300.0,
+      "promedio": 3300,
+      "fuente": "MAG Cañuelas"
+    },
     "novillito": {
       "min": 2900,
       "max": 3360,
@@ -63,37 +75,25 @@
       "promedio": 3000,
       "fuente": "fallback"
     },
-    "vaca": {
-      "min": 1700,
-      "max": 1920,
-      "promedio": 1800,
-      "fuente": "fallback"
-    },
     "ternero": {
       "min": 3200,
       "max": 3450,
       "promedio": 3300,
       "fuente": "fallback"
-    },
-    "toro": {
-      "min": 1600,
-      "max": 1800,
-      "promedio": 1700,
-      "fuente": "fallback"
     }
   },
   "relaciones": {
-    "soja_urea": 37.8,
+    "soja_urea": 37.9,
     "soja_fosfato": 22.7,
     "soja_glifosato_100l": 2.3,
     "soja_semilla": 3.0,
-    "maiz_urea": 61.9,
-    "maiz_fosfato": 37.1,
+    "maiz_urea": 62.0,
+    "maiz_fosfato": 37.2,
     "maiz_glifosato_100l": 3.7,
     "maiz_semilla": 8.7,
-    "trigo_urea": 57.3,
-    "trigo_fosfato": 34.4,
-    "trigo_glifosato_100l": 3.4,
+    "trigo_urea": 57.5,
+    "trigo_fosfato": 34.5,
+    "trigo_glifosato_100l": 3.5,
     "ternero_novillo": 1.16,
     "maiz_kg_novillo": 0.092,
     "soja_maiz": 1.64
