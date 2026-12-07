@@ -1,33 +1,33 @@
 {
-  "fecha": "05/12/2026",
-  "hora": "17:05",
-  "timestamp": "2026-12-05T17:05:13.348211-03:00",
+  "fecha": "07/12/2026",
+  "hora": "19:34",
+  "timestamp": "2026-12-07T19:34:36.940422-03:00",
   "dolar": {
     "compra": 1595.0,
     "venta": 1645.0,
     "fuente": "DolarAPI · BNA Oficial"
   },
   "granos": {
-    "trigo": {
-      "ars": 318600.0,
-      "usd_tn": 193.68,
-      "usd_qq": 19.37,
-      "mes": "Disponible",
-      "fuente": "Agrofy"
+    "soja": {
+      "ars": 430000,
+      "usd_tn": 261.4,
+      "usd_qq": 26.14,
+      "mes": "Referencia",
+      "fuente": "fallback"
     },
     "maiz": {
-      "ars": 288000.0,
-      "usd_tn": 175.08,
-      "usd_qq": 17.51,
-      "mes": "Disponible",
-      "fuente": "Agrofy"
+      "ars": 262675,
+      "usd_tn": 159.68,
+      "usd_qq": 15.97,
+      "mes": "Referencia",
+      "fuente": "fallback"
     },
-    "soja": {
-      "ars": 575000.0,
-      "usd_tn": 349.54,
-      "usd_qq": 34.95,
-      "mes": "Disponible",
-      "fuente": "Agrofy"
+    "trigo": {
+      "ars": 283412,
+      "usd_tn": 172.29,
+      "usd_qq": 17.23,
+      "mes": "Referencia",
+      "fuente": "fallback"
     },
     "girasol": {
       "ars": 500000,
@@ -83,19 +83,19 @@
     }
   },
   "relaciones": {
-    "soja_urea": 28.6,
-    "soja_fosfato": 17.2,
-    "soja_glifosato_100l": 1.7,
-    "soja_semilla": 2.3,
-    "maiz_urea": 57.1,
-    "maiz_fosfato": 34.3,
-    "maiz_glifosato_100l": 3.4,
-    "maiz_semilla": 8.0,
-    "trigo_urea": 51.6,
-    "trigo_fosfato": 31.0,
-    "trigo_glifosato_100l": 3.1,
+    "soja_urea": 38.3,
+    "soja_fosfato": 23.0,
+    "soja_glifosato_100l": 2.3,
+    "soja_semilla": 3.1,
+    "maiz_urea": 62.6,
+    "maiz_fosfato": 37.6,
+    "maiz_glifosato_100l": 3.8,
+    "maiz_semilla": 8.8,
+    "trigo_urea": 58.0,
+    "trigo_fosfato": 34.8,
+    "trigo_glifosato_100l": 3.5,
     "ternero_novillo": 1.16,
-    "maiz_kg_novillo": 0.101,
-    "soja_maiz": 2.0
+    "maiz_kg_novillo": 0.092,
+    "soja_maiz": 1.64
   }
 }
