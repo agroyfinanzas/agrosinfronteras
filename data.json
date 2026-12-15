@@ -1,47 +1,47 @@
 {
-  "fecha": "13/12/2026",
-  "hora": "01:05",
-  "timestamp": "2026-12-13T01:05:15.927861-03:00",
+  "fecha": "15/12/2026",
+  "hora": "03:14",
+  "timestamp": "2026-12-15T03:14:46.712798-03:00",
   "dolar": {
     "compra": 1605.0,
     "venta": 1655.0,
     "fuente": "DolarAPI · BNA Oficial"
   },
   "granos": {
-    "trigo": {
-      "ars": 331900.0,
-      "usd_tn": 200.54,
-      "usd_qq": 20.05,
-      "mes": "Disponible",
-      "fuente": "Agrofy"
+    "soja": {
+      "ars": 430000,
+      "usd_tn": 259.82,
+      "usd_qq": 25.98,
+      "mes": "Referencia",
+      "fuente": "fallback"
     },
     "maiz": {
-      "ars": 292000.0,
-      "usd_tn": 176.44,
-      "usd_qq": 17.64,
-      "mes": "Disponible",
-      "fuente": "Agrofy"
+      "ars": 262675,
+      "usd_tn": 158.72,
+      "usd_qq": 15.87,
+      "mes": "Referencia",
+      "fuente": "fallback"
     },
-    "soja": {
-      "ars": 570000.0,
-      "usd_tn": 344.41,
-      "usd_qq": 34.44,
-      "mes": "Disponible",
-      "fuente": "Agrofy"
+    "trigo": {
+      "ars": 283412,
+      "usd_tn": 171.25,
+      "usd_qq": 17.12,
+      "mes": "Referencia",
+      "fuente": "fallback"
     },
     "girasol": {
-      "ars": 647600.0,
-      "usd_tn": 391.3,
-      "usd_qq": 39.13,
-      "mes": "Disponible",
-      "fuente": "Agrofy"
+      "ars": 500000,
+      "usd_tn": 302.11,
+      "usd_qq": 30.21,
+      "mes": "Referencia",
+      "fuente": "fallback"
     },
     "sorgo": {
-      "ars": 299515.0,
-      "usd_tn": 180.98,
-      "usd_qq": 18.1,
-      "mes": "Disponible",
-      "fuente": "Agrofy"
+      "ars": 269600,
+      "usd_tn": 162.9,
+      "usd_qq": 16.29,
+      "mes": "Referencia",
+      "fuente": "fallback"
     }
   },
   "hacienda": {
@@ -83,19 +83,19 @@
     }
   },
   "relaciones": {
-    "soja_urea": 29.0,
-    "soja_fosfato": 17.4,
-    "soja_glifosato_100l": 1.7,
-    "soja_semilla": 2.3,
-    "maiz_urea": 56.7,
-    "maiz_fosfato": 34.0,
-    "maiz_glifosato_100l": 3.4,
-    "maiz_semilla": 7.9,
-    "trigo_urea": 49.9,
-    "trigo_fosfato": 29.9,
-    "trigo_glifosato_100l": 3.0,
+    "soja_urea": 38.5,
+    "soja_fosfato": 23.1,
+    "soja_glifosato_100l": 2.3,
+    "soja_semilla": 3.1,
+    "maiz_urea": 63.0,
+    "maiz_fosfato": 37.8,
+    "maiz_glifosato_100l": 3.8,
+    "maiz_semilla": 8.8,
+    "trigo_urea": 58.4,
+    "trigo_fosfato": 35.0,
+    "trigo_glifosato_100l": 3.5,
     "ternero_novillo": 1.16,
-    "maiz_kg_novillo": 0.102,
-    "soja_maiz": 1.95
+    "maiz_kg_novillo": 0.092,
+    "soja_maiz": 1.64
   }
 }
