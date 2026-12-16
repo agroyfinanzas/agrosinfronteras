@@ -1,45 +1,45 @@
 {
-  "fecha": "15/12/2026",
-  "hora": "03:14",
-  "timestamp": "2026-12-15T03:14:46.712798-03:00",
+  "fecha": "16/12/2026",
+  "hora": "01:10",
+  "timestamp": "2026-12-16T01:10:11.043866-03:00",
   "dolar": {
-    "compra": 1605.0,
-    "venta": 1655.0,
+    "compra": 1600.0,
+    "venta": 1650.0,
     "fuente": "DolarAPI · BNA Oficial"
   },
   "granos": {
     "soja": {
       "ars": 430000,
-      "usd_tn": 259.82,
-      "usd_qq": 25.98,
+      "usd_tn": 260.61,
+      "usd_qq": 26.06,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "maiz": {
       "ars": 262675,
-      "usd_tn": 158.72,
-      "usd_qq": 15.87,
+      "usd_tn": 159.2,
+      "usd_qq": 15.92,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "trigo": {
       "ars": 283412,
-      "usd_tn": 171.25,
-      "usd_qq": 17.12,
+      "usd_tn": 171.76,
+      "usd_qq": 17.18,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "girasol": {
       "ars": 500000,
-      "usd_tn": 302.11,
-      "usd_qq": 30.21,
+      "usd_tn": 303.03,
+      "usd_qq": 30.3,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "sorgo": {
       "ars": 269600,
-      "usd_tn": 162.9,
-      "usd_qq": 16.29,
+      "usd_tn": 163.39,
+      "usd_qq": 16.34,
       "mes": "Referencia",
       "fuente": "fallback"
     }
@@ -83,16 +83,16 @@
     }
   },
   "relaciones": {
-    "soja_urea": 38.5,
-    "soja_fosfato": 23.1,
+    "soja_urea": 38.4,
+    "soja_fosfato": 23.0,
     "soja_glifosato_100l": 2.3,
     "soja_semilla": 3.1,
-    "maiz_urea": 63.0,
-    "maiz_fosfato": 37.8,
+    "maiz_urea": 62.8,
+    "maiz_fosfato": 37.7,
     "maiz_glifosato_100l": 3.8,
     "maiz_semilla": 8.8,
-    "trigo_urea": 58.4,
-    "trigo_fosfato": 35.0,
+    "trigo_urea": 58.2,
+    "trigo_fosfato": 34.9,
     "trigo_glifosato_100l": 3.5,
     "ternero_novillo": 1.16,
     "maiz_kg_novillo": 0.092,
