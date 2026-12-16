@@ -1,101 +1,101 @@
 {
   "fecha": "16/12/2026",
-  "hora": "01:10",
-  "timestamp": "2026-12-16T01:10:11.043866-03:00",
+  "hora": "16:19",
+  "timestamp": "2026-12-16T16:19:20.878349-03:00",
   "dolar": {
-    "compra": 1600.0,
-    "venta": 1650.0,
+    "compra": 1595.0,
+    "venta": 1645.0,
     "fuente": "DolarAPI · BNA Oficial"
   },
   "granos": {
     "soja": {
       "ars": 430000,
-      "usd_tn": 260.61,
-      "usd_qq": 26.06,
+      "usd_tn": 261.4,
+      "usd_qq": 26.14,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "maiz": {
       "ars": 262675,
-      "usd_tn": 159.2,
-      "usd_qq": 15.92,
+      "usd_tn": 159.68,
+      "usd_qq": 15.97,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "trigo": {
       "ars": 283412,
-      "usd_tn": 171.76,
-      "usd_qq": 17.18,
+      "usd_tn": 172.29,
+      "usd_qq": 17.23,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "girasol": {
       "ars": 500000,
-      "usd_tn": 303.03,
-      "usd_qq": 30.3,
+      "usd_tn": 303.95,
+      "usd_qq": 30.39,
       "mes": "Referencia",
       "fuente": "fallback"
     },
     "sorgo": {
       "ars": 269600,
-      "usd_tn": 163.39,
-      "usd_qq": 16.34,
+      "usd_tn": 163.89,
+      "usd_qq": 16.39,
       "mes": "Referencia",
       "fuente": "fallback"
     }
   },
   "hacienda": {
-    "novillito": {
-      "min": 2900,
-      "max": 3360,
-      "promedio": 3050,
-      "fuente": "fallback"
-    },
     "novillo": {
-      "min": 2700,
-      "max": 3100,
-      "promedio": 2850,
-      "fuente": "fallback"
+      "min": 263.0,
+      "max": 4400.0,
+      "promedio": 3182,
+      "fuente": "MAG Cañuelas"
+    },
+    "novillito": {
+      "min": 760.0,
+      "max": 5100.0,
+      "promedio": 3700,
+      "fuente": "MAG Cañuelas"
     },
     "vaquillona": {
-      "min": 2800,
-      "max": 3200,
-      "promedio": 3000,
-      "fuente": "fallback"
+      "min": 2100.0,
+      "max": 5100.0,
+      "promedio": 3932,
+      "fuente": "MAG Cañuelas"
     },
     "vaca": {
-      "min": 1700,
-      "max": 1920,
-      "promedio": 1800,
-      "fuente": "fallback"
+      "min": 830.0,
+      "max": 3600.0,
+      "promedio": 2405,
+      "fuente": "MAG Cañuelas"
+    },
+    "toro": {
+      "min": 153.0,
+      "max": 3800.0,
+      "promedio": 2682,
+      "fuente": "MAG Cañuelas"
     },
     "ternero": {
       "min": 3200,
       "max": 3450,
       "promedio": 3300,
       "fuente": "fallback"
-    },
-    "toro": {
-      "min": 1600,
-      "max": 1800,
-      "promedio": 1700,
-      "fuente": "fallback"
     }
   },
   "relaciones": {
-    "soja_urea": 38.4,
+    "soja_urea": 38.3,
     "soja_fosfato": 23.0,
     "soja_glifosato_100l": 2.3,
     "soja_semilla": 3.1,
-    "maiz_urea": 62.8,
-    "maiz_fosfato": 37.7,
+    "maiz_urea": 62.6,
+    "maiz_fosfato": 37.6,
     "maiz_glifosato_100l": 3.8,
     "maiz_semilla": 8.8,
-    "trigo_urea": 58.2,
-    "trigo_fosfato": 34.9,
+    "trigo_urea": 58.0,
+    "trigo_fosfato": 34.8,
     "trigo_glifosato_100l": 3.5,
-    "ternero_novillo": 1.16,
-    "maiz_kg_novillo": 0.092,
+    "ternero_novillo": 1.04,
+    "maiz_kg_novillo": 0.083,
     "soja_maiz": 1.64
   }
 }
