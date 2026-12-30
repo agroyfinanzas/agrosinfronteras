@@ -1,7 +1,7 @@
 {
-  "fecha": "29/12/2026",
-  "hora": "19:39",
-  "timestamp": "2026-12-29T19:39:48.647323-03:00",
+  "fecha": "30/12/2026",
+  "hora": "13:51",
+  "timestamp": "2026-12-30T13:51:12.828010-03:00",
   "dolar": {
     "compra": 1605.0,
     "venta": 1655.0,
@@ -46,33 +46,33 @@
   },
   "hacienda": {
     "novillo": {
-      "min": 397.0,
-      "max": 4850.0,
-      "promedio": 3439,
+      "min": 2700.0,
+      "max": 2700.0,
+      "promedio": 2700,
       "fuente": "MAG Cañuelas"
     },
     "novillito": {
-      "min": 3300.0,
-      "max": 5200.0,
-      "promedio": 4456,
+      "min": 4700.0,
+      "max": 4900.0,
+      "promedio": 4800,
       "fuente": "MAG Cañuelas"
     },
     "vaquillona": {
-      "min": 2800.0,
-      "max": 5300.0,
-      "promedio": 4269,
+      "min": 4300.0,
+      "max": 5100.0,
+      "promedio": 4530,
       "fuente": "MAG Cañuelas"
     },
     "vaca": {
-      "min": 590.0,
-      "max": 3600.0,
-      "promedio": 2385,
+      "min": 2800.0,
+      "max": 3400.0,
+      "promedio": 2953,
       "fuente": "MAG Cañuelas"
     },
     "toro": {
-      "min": 103.0,
-      "max": 3770.0,
-      "promedio": 2694,
+      "min": 3300.0,
+      "max": 3700.0,
+      "promedio": 3558,
       "fuente": "MAG Cañuelas"
     },
     "ternero": {
@@ -94,8 +94,8 @@
     "trigo_urea": 58.4,
     "trigo_fosfato": 35.0,
     "trigo_glifosato_100l": 3.5,
-    "ternero_novillo": 0.96,
-    "maiz_kg_novillo": 0.076,
+    "ternero_novillo": 1.22,
+    "maiz_kg_novillo": 0.097,
     "soja_maiz": 1.64
   }
 }
